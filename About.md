@@ -1,0 +1,1 @@
+List of zip codes and coordinates taken from https://gist.github.com/erichurst/7882666. I edited them into a JSON file consisting of only NC zip codes.
